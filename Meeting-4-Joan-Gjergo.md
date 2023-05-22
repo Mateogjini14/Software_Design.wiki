@@ -22,6 +22,7 @@ Reviewed functional requirements
 Added non-functional Requirements
 User Scenarios
 
-Decisions Made: Joan Gjergo reviewed functional requirements.
+Decisions Made: 
+Joan Gjergo reviewed functional requirements.
 
-Time, Place Agenda for Next Meeting Online 21:05:03
+Time, Place Agenda for Next Meeting: Online 21/05/23
