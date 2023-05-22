@@ -1,6 +1,6 @@
 Team Name: TEAM MOTO
 
-Date of Meeting: 24.04.2023
+Date of Meeting: 02.05.2023
 
 Start Time: 17:00
 
