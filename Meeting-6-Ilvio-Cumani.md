@@ -28,6 +28,7 @@ Fixed Class diagram
 Fixed Non-Functional Requirements
 Fixed Sequence Diagrams
 Fixed Collaboration Diagram
+BPMN diagrams.
 
 
 Ilvio Cumani added user scenarios, fixed Class diagrams and added External Requirements
@@ -35,6 +36,7 @@ Joan Gjergo added Product requirements and extended use cases
 Mateo fixed non functional requirements, and Domain requirements
 Xhensil Gjini added Organizational Requirements
 Erli Aded Data flow diagrams and fixed Collaboration Diagram
-Edrin Molla Fixed Sequence Diagram 
+Edrin Molla  fixed Non-functional Requirements fixed, fixed sequence diagrams, 
+added domain requirements discussed next topics, discussed BPMN diagrams.
 
 Time, Place Agenda for Next Meeting: Online
