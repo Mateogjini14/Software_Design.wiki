@@ -31,6 +31,8 @@ Fixed Collaboration Diagram
 BPMN diagrams.
 
 
+Decisions Made
+
 Ilvio Cumani added user scenarios, fixed Class diagrams and added External Requirements
 Joan Gjergo added Product requirements and extended use cases
 Mateo fixed non functional requirements, and Domain requirements
