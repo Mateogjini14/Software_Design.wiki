@@ -21,6 +21,7 @@ Topics Discussed:
 => Fixed Document.
 => Uploaded the Diagrams. 
 => Fixed Diagrams. 
+=> Added Appendix section
 
 Work done by me: Fixed the Collaboration Diagrams for Log in, Courses, Community etc. removing unwanted objects and entities. Fixed problem in Activity Diagram in Document in Diagram, "User Creates Course". 
 
